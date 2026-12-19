@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt – Ekeby Maskinservice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">Ekeby <span>Maskinservice</span></a>
+    <nav>
+      <a href="index.html">Hem</a>
+      <a href="produkter.html">Produkter</a>
+      <a href="dackverkstad.html">Däckverkstad</a>
+      <a href="service-pa-vag.html">Service på väg</a>
+      <a href="enduro-mx.html">Enduro MX</a>
+      <a href="kontakt.html" class="aktiv">Kontakt</a>
+    </nav>
+  </div>
+</header>
+<div class="sidnav">
+  <div class="wrap">
+    <a href="index.html" onclick="if (history.length > 1) { history.back(); return false; }">&larr; Tillbaka</a>
+    <a href="index.html">Hem</a>
+  </div>
+</div>
+<main>
+  <div class="wrap info">
+    <div>
+      <h1>Kontakt</h1>
+      <table>
+        <tr><td>Adress</td><td>Frommesta 505, 692 91 Kumla</td></tr>
+        <tr><td>Telefon</td><td><a href="tel:+4619236333">019-23 63 33</a></td></tr>
+      </table>
+      <h2>Öppettider</h2>
+      <table>
+        <tr><td>Måndag–torsdag</td><td>08:00–16:00</td></tr>
+        <tr><td>Fredag</td><td>08:00–15:00</td></tr>
+        <tr><td>Lördag–söndag</td><td>Stängt</td></tr>
+      </table>
+      <img class="foto" src="bilder/126338251_1781526788672747_6413147719598718590_n.jpg" alt="Skyltarna vid infarten">
+      <div class="karta" style="margin-top:20px">
+        <iframe src="https://maps.google.com/maps?q=Frommesta%20505%2C%20692%2091%20Kumla&amp;output=embed" loading="lazy" title="Karta till Ekeby Maskinservice"></iframe>
+      </div>
+    </div>
+    <div>
+      <h2>Skicka ett meddelande</h2>
+      <p>Meddelanden besvaras i mån av tid. Ring helst på <a href="tel:+4619236333">019-23 63 33</a>.</p>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="WEB3FORMS-NYCKEL">
+        <input type="hidden" name="subject" value="Nytt meddelande från hemsidan">
+        <input type="checkbox" name="botcheck" class="dold">
+        <label for="namn">Namn</label>
+        <input id="namn" name="namn" required>
+        <label for="telefon">Telefon</label>
+        <input id="telefon" name="telefon" type="tel">
+        <label for="epost">E-post</label>
+        <input id="epost" name="email" type="email" required>
+        <label for="meddelande">Meddelande</label>
+        <textarea id="meddelande" name="meddelande" required></textarea>
+        <button class="knapp" type="submit">Skicka</button>
+      </form>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap info">
+    <div>
+      <strong>Ekeby Maskinservice</strong><br>
+      Frommesta 505<br>
+      692 91 Kumla<br>
+      Telefon: <a href="tel:+4619236333">019-23 63 33</a>
+    </div>
+    <div>
+      <strong>Öppettider</strong><br>
+      Måndag–torsdag 08:00–16:00<br>
+      Fredag 08:00–15:00<br>
+      Lördag–söndag stängt
+    </div>
+    <div>
+      <strong>Våra varumärken</strong>
+      <div class="marken">
+        <span class="marke logo"><img src="bilder/loggor/karcher.svg" alt="Kärcher"></span><span class="marke logo"><img src="bilder/loggor/husqvarna.svg" alt="Husqvarna"></span><span class="marke logo"><img src="bilder/loggor/gardena.svg" alt="Gardena"></span><span class="marke logo"><img src="bilder/loggor/ryobi.svg" alt="Ryobi"></span><span class="marke logo"><img src="bilder/loggor/jonsered.png" alt="Jonsered"></span><span class="marke logo"><img src="bilder/loggor/briggs.png" alt="Briggs &amp; Stratton"></span><span class="marke logo"><img src="bilder/loggor/klippo.png" alt="Klippo"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
