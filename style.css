@@ -187,3 +187,5 @@ footer .marken .marke.logo { background: #fff; border-color: #fff; padding: 6px 
 footer .marken .marke.logo img { height: 22px; }
 
 .foto { display: block; max-width: 100%; width: 520px; border-radius: 4px; border-bottom: 5px solid var(--gul); margin: 20px 0; }
+
+.sajtlogga img { height: 56px; width: auto; display: block; }
